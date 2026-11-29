@@ -1,0 +1,207 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Current Process" id="w05-process">
+    <mxGraphModel dx="2569" dy="1003" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=24;fontStyle=1;fontColor=#183c43;align=left;" value="CIT 140 · Week 5 | Current Appointment Process" vertex="1">
+          <mxGeometry height="40" width="1080" x="-10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="instructions" parent="1" style="text;html=1;fontSize=13;align=left;whiteSpace=wrap;" value="Replace this line with your process start and end. Add supported steps and decisions in the responsible role&#39;s lane. Label decision branches and source IDs." vertex="1">
+          <mxGeometry height="45" width="1080" x="40" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="visitor" parent="1" style="swimlane;horizontal=0;startSize=145;html=1;fillColor=#e8f1ef;strokeColor=#5a7c7d;fontSize=15;fontStyle=1;" value="Visitor" vertex="1">
+          <mxGeometry height="145" width="1080" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-1" parent="visitor" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Submit appointment request by portal or phone." vertex="1">
+          <mxGeometry height="80" width="120" x="165" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="scheduling" parent="1" style="swimlane;horizontal=0;startSize=145;html=1;fillColor=#e8f1ef;strokeColor=#5a7c7d;fontSize=15;fontStyle=1;" value="Scheduling" vertex="1">
+          <mxGeometry height="130" width="1080" x="40" y="232" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-31" edge="1" parent="scheduling" source="C9K32M9RRQpW6rDoFvjx-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-3" parent="scheduling" style="rounded=0;whiteSpace=wrap;html=1;" value="Record request time and support preferences (W05-S01)" vertex="1">
+          <mxGeometry height="65" width="120" x="160" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-30" parent="scheduling" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Required booking details completed" vertex="1">
+          <mxGeometry height="80" width="180" x="330" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-45" edge="1" parent="scheduling" source="C9K32M9RRQpW6rDoFvjx-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-32" parent="scheduling" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="545" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-34" edge="1" parent="scheduling" source="C9K32M9RRQpW6rDoFvjx-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-42" parent="scheduling" style="rounded=0;whiteSpace=wrap;html=1;" value="Contact visitor for missing details and revie revised request." vertex="1">
+          <mxGeometry height="40" width="330" x="630" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-44" parent="scheduling" style="rounded=0;whiteSpace=wrap;html=1;" value="Request clinical readiness decision." vertex="1">
+          <mxGeometry height="30" width="330" x="630" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="clinical" parent="1" style="swimlane;horizontal=0;startSize=145;html=1;fillColor=#e8f1ef;strokeColor=#5a7c7d;fontSize=15;fontStyle=1;" value="Clinical&lt;br&gt;Operations" vertex="1">
+          <mxGeometry height="145" width="1070" x="40" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-47" parent="clinical" style="rounded=0;whiteSpace=wrap;html=1;" value="Check room and qualified clinician availability (W05-S02)&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="200" x="160" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-51" parent="clinical" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Room and qualified clinician avaiable?" vertex="1">
+          <mxGeometry height="65" width="180" x="390" y="9" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-52" edge="1" parent="clinical" source="C9K32M9RRQpW6rDoFvjx-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.07;entryY=0.272;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-61" edge="1" parent="clinical" source="C9K32M9RRQpW6rDoFvjx-53" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="690" y="20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-53" parent="clinical" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="70" x="580" y="9" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-55" parent="clinical" style="rounded=0;whiteSpace=wrap;html=1;" value="Record appointment as Ready" vertex="1">
+          <mxGeometry height="30" width="245" x="690" y="9" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-56" parent="clinical" style="rounded=0;whiteSpace=wrap;html=1;" value="Keep appointment Held and review capacity" vertex="1">
+          <mxGeometry height="30" width="245" x="690" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-58" edge="1" parent="clinical" source="C9K32M9RRQpW6rDoFvjx-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-79" parent="clinical" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Held" vertex="1">
+          <mxGeometry height="30" width="60" x="490" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="intake" parent="1" style="swimlane;horizontal=0;startSize=145;html=1;fillColor=#e8f1ef;strokeColor=#5a7c7d;fontSize=15;fontStyle=1;" value="Intake" vertex="1">
+          <mxGeometry height="160" width="1090" x="40" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-40" edge="1" parent="intake" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="859.9999999999995" y="-70" as="sourcePoint" />
+            <mxPoint x="859.9999999999995" y="-55" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-69" edge="1" parent="intake" source="C9K32M9RRQpW6rDoFvjx-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-66" parent="intake" style="rounded=0;whiteSpace=wrap;html=1;" value="Find appointment and check readiness status (W05-S03)" vertex="1">
+          <mxGeometry height="40" width="150" x="150" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-75" edge="1" parent="intake" source="C9K32M9RRQpW6rDoFvjx-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-71">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-68" parent="intake" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Status" vertex="1">
+          <mxGeometry height="80" width="80" x="340" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-70" parent="intake" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ready" vertex="1">
+          <mxGeometry height="30" width="60" x="445" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-71" parent="intake" style="rounded=0;whiteSpace=wrap;html=1;" value="Confirm support arragments" vertex="1">
+          <mxGeometry height="40" width="60" x="530" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-86" edge="1" parent="intake" source="C9K32M9RRQpW6rDoFvjx-80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-66">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-80" parent="intake" style="rounded=0;whiteSpace=wrap;html=1;" value="Open exception review with Scheduling and Clinical Operations" vertex="1">
+          <mxGeometry height="40" width="140" x="800" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-92" edge="1" parent="intake" source="C9K32M9RRQpW6rDoFvjx-80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-80">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-93" edge="1" parent="intake" source="C9K32M9RRQpW6rDoFvjx-80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.527;entryY=0.847;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-68">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-94" parent="intake" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="W05-s04 incident: Intake still saw Held" vertex="1">
+          <mxGeometry height="30" width="60" x="990" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="handoff" parent="1" style="swimlane;horizontal=0;startSize=145;html=1;fillColor=#e8f1ef;strokeColor=#5a7c7d;fontSize=15;fontStyle=1;" value="Next staff team" vertex="1">
+          <mxGeometry height="130" width="1090" x="40" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-96" parent="handoff" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Receive visitor" vertex="1">
+          <mxGeometry height="80" width="120" x="510" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="text;html=1;fontSize=13;align=left;" value="Symbol key (copy these shapes into your lanes; they are not case steps)" vertex="1">
+          <mxGeometry height="30" width="1080" x="20" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="l-start" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff7ee;strokeColor=#95694b;" value="Start / end" vertex="1">
+          <mxGeometry height="45" width="130" x="150" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="l-activity" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#edf5f2;strokeColor=#5a7c7d;" value="Activity" vertex="1">
+          <mxGeometry height="45" width="130" x="395" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="l-decision" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff7ee;strokeColor=#95694b;" value="Decision?" vertex="1">
+          <mxGeometry height="65" width="100" x="600" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="l-arrow" edge="1" parent="1" style="endArrow=block;html=1;strokeColor=#5a7c7d;" value="Labeled sequence">
+          <mxGeometry relative="1" y="-35" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="780" y="750" as="sourcePoint" />
+            <mxPoint x="980" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-29" edge="1" parent="1" source="C9K32M9RRQpW6rDoFvjx-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#000000;" target="C9K32M9RRQpW6rDoFvjx-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-46" edge="1" parent="1" source="C9K32M9RRQpW6rDoFvjx-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-98" edge="1" parent="1" source="C9K32M9RRQpW6rDoFvjx-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620.0000000000002" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Yes" vertex="1">
+          <mxGeometry height="30" width="60" x="580" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-36" edge="1" parent="1" source="C9K32M9RRQpW6rDoFvjx-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.333;entryY=0.667;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-50" edge="1" parent="1" source="C9K32M9RRQpW6rDoFvjx-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-97" edge="1" parent="1" source="C9K32M9RRQpW6rDoFvjx-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-96">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-99" edge="1" parent="1" source="C9K32M9RRQpW6rDoFvjx-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="C9K32M9RRQpW6rDoFvjx-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="C9K32M9RRQpW6rDoFvjx-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="No" vertex="1">
+          <mxGeometry height="30" width="60" x="520" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Scope and Findings" id="w05-findings">
+    <mxGraphModel dx="1109" dy="795" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=24;fontStyle=1;fontColor=#183c43;align=left;" value="Week 5 | Scope and Findings" vertex="1">
+          <mxGeometry height="40" width="1070" x="45" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=12;fontSize=15;fillColor=#edf5f2;strokeColor=#5a7c7d;" value="&lt;b&gt;1 · Process scope&lt;/b&gt;&lt;br&gt;&lt;div&gt;Destiny Renee Johnson&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;This model shows how Cedar Junction Clinic handles an appointment from the visitor’s request to Intake’s handoff to the next staff team. It includes the Visitor, Scheduling, Clinical Operations, Intake, and the Next Staff Team. It also shows what happens when Intake sees Held. Treatment and billing are outside the scope.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="1070" x="45" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="walkthrough" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=12;fontSize=15;fillColor=#fff7ee;strokeColor=#95694b;" value="&lt;b&gt;2 · Check the two paths&lt;/b&gt;&lt;br&gt;&lt;div&gt;Ordinary appointment: The visitor submits a request → Scheduling records the details → Clinical Operations checks availability and records Ready → the visitor arrives → Intake confirms support arrangements and hands off the visitor.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Incident appointment: Scheduling records a held slot and issues a booking confirmation → the visitor arrives → Intake still shows Held → Dana opens an exception review (W05-S04). The trace shows no completed readiness decision reaching Intake before arrival. It cannot prove whether the decision was made elsewhere or why it is missing.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="1070" x="45" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="sources" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=12;fontSize=15;fillColor=#edf5f2;strokeColor=#5a7c7d;" value="&lt;b&gt;3 · Evidence and model review&lt;/b&gt;&lt;br&gt;&lt;div&gt;W05-S01 supports Scheduling’s request review and booking confirmation. W05-S02 supports the availability check and Ready/Held decision. W05-S03 supports Intake’s status check, support confirmation, and exception review. W05-S04 supports the incident path.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;After checking the records, I showed booking confirmation and clinical readiness as separate steps. To resolve the unclear handoff, I would check the Clinical Operations readiness record and the Intake status history for the appointment.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="1070" x="45" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="reflection" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=12;fontSize=15;fillColor=#fff7ee;strokeColor=#95694b;" value="&lt;b&gt;4 · Learning reflection (reuse your Discord paragraph)&lt;/b&gt;&lt;br&gt;Mapping the process helped me see how a visitor could receive a booking confirmation while Intake still showed the appointment as Held. The incident trace (W05-S04) made it clear where the information was missing: Intake had no completed readiness decision in the trace before the visitor arrived. In Week 4, I focused on what the clinic needed. This week, I traced what staff currently do and where the handoff becomes unclear." vertex="1">
+          <mxGeometry height="140" width="1070" x="45" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="evidence" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=12;fontSize=14;fillColor=#edf5f2;strokeColor=#5a7c7d;" value="&lt;b&gt;5 · Portfolio evidence&lt;/b&gt;&lt;br&gt;&lt;div&gt;Editable model: Johnson_Destiny_CIT140_Week05_As_Is_Process_Model.drawio&lt;/div&gt;&lt;div&gt;Discord evidence: Week05/Evidence/Week05_Discord_Post.png&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="1070" x="45" y="680" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
